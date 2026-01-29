@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Well Soon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="console">
+
+    <div id="boot">
+        <h3>HAY SAYANG🤍</h3>
+        <p>> SCANNING HEALTH STATUS...</p>
+        <div class="loading" id="bar"></div>
+        <p id="percent">0%</p>
+        <p style="font-size:12px">please rest…</p>
+    </div>
+
+    <div id="menu" class="hidden">
+        <h2>GET WELL SOON</h2>
+        <p>don't forget to rest well, sleep well, eat well, and love me so well.</p>
+        <button class="btn" onclick="openMsg()">Message</button>
+        <button class="btn" onclick="hug()">Virtual Hug</button>
+        <button class="btn" onclick="alert('Reminder sent: minum obat & tidur 😌')">
+            Reminder
+        </button>
+    </div>
+
+    <div id="msg" class="hidden">
+        <h3>From Your Girl <span class="heart">💖</span></h3>
+        <div class="box" id="typedText"></div>
+        <button class="btn" onclick="back()">BACK</button>
+    </div>
+
+</div>
+
+<audio id="beep" src="https://assets.mixkit.co/sfx/preview/mixkit-retro-game-notification-212.mp3"></audio>
+<audio id="heartbeat" loop src="https://assets.mixkit.co/sfx/preview/mixkit-heartbeat-482.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
